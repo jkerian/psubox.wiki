@@ -5,4 +5,8 @@
 <img src="files/OpenScad - Back of Panel.png">
 
 # Pictures of the Finished product
-TODO
+<img src="files/FrontPanel.jpg">
+<p>
+<img src="files/PSUSide.jpg">
+<p>
+<img src="files/SupplyBack.jpg">
